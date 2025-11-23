@@ -1,0 +1,14 @@
+{
+  "playerStats": {
+    "leadership": 85,
+    "military": 95,
+    "diplomacy": 60,
+    "popularity": 70,
+    "gold": 1000,
+    "armySize": 5000
+  },
+  "year": 1793,
+  "currentEventId": "siege_of_toulon",
+  "history": [],
+  "currentNarrative": "Royalist forces have seized Toulon and invited the British fleet into the harbor. As a young artillery officer, you see a critical weakness in their defenses.\n\nYour reputation as a brilliant leader precedes you, inspiring confidence in your men."
+}

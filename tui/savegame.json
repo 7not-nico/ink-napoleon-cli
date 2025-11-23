@@ -1,0 +1,12 @@
+{
+  "playerStats": {
+    "leadership": 85,
+    "military": 95,
+    "diplomacy": 60,
+    "popularity": 70
+  },
+  "year": 1793,
+  "currentEventId": null,
+  "history": [],
+  "currentNarrative": null
+}

@@ -1,0 +1,116 @@
+{
+  "sources": {
+    "roberts_life": {
+      "id": "roberts_life",
+      "title": "Napoleon: A Life",
+      "author": "Andrew Roberts",
+      "year": 2014,
+      "pages": 976,
+      "isbn": "978-0-670-02532-9",
+      "publisher": "Penguin Books",
+      "focus": "Comprehensive biography with extensive primary source research",
+      "reliability": 0.95,
+      "type": "secondary",
+      "usage": [
+        "character_development",
+        "military_campaigns",
+        "political_decisions",
+        "personal_relationships",
+        "leadership_style"
+      ],
+      "key_insights": {
+        "personality": "Brilliant strategist with Corsican fire, charismatic leader",
+        "military_genius": "Master of maneuver warfare and rapid decision-making",
+        "political_acumen": "Revolutionary reformer who became authoritarian emperor",
+        "personal_life": "Complex marriage to Josephine, family political placements"
+      },
+      "citations_used": []
+    },
+    "gueniffey_bonaparte": {
+      "id": "gueniffey_bonaparte",
+      "title": "Bonaparte",
+      "author": "Patrice Gueniffey",
+      "year": 2015,
+      "pages": 448,
+      "isbn": "978-0674732716",
+      "publisher": "Harvard University Press",
+      "focus": "Detailed account of rise from Corsica to Consul for Life",
+      "reliability": 0.92,
+      "type": "secondary",
+      "usage": [
+        "early_career",
+        "corsican_background",
+        "italian_campaign",
+        "rise_to_power",
+        "revolutionary_period"
+      ],
+      "key_insights": {
+        "origins": "Corsican patriot with French education, artillery expertise",
+        "early_success": "Brilliant Italian campaign established military reputation",
+        "political_rise": "Coup of 18 Brumaire, First Consul appointment",
+        "character": "Ambitious, intelligent, ruthless when necessary"
+      },
+      "citations_used": []
+    },
+    "roberts_great": {
+      "id": "roberts_great",
+      "title": "Napoleon the Great",
+      "author": "Andrew Roberts",
+      "year": 2021,
+      "pages": 656,
+      "isbn": "978-1644450340",
+      "publisher": "Penguin Books",
+      "focus": "In-depth exploration of military and political genius",
+      "reliability": 0.94,
+      "type": "secondary",
+      "usage": [
+        "military_strategy",
+        "political_reforms",
+        "imperial_administration",
+        "european_diplomacy",
+        "legacy_assessment"
+      ],
+      "key_insights": {
+        "military_innovation": "Corps system, combined arms, rapid maneuvers",
+        "administrative_reforms": "Napoleonic Code, merit-based bureaucracy",
+        "continental_system": "Economic warfare against Britain",
+        "downfall": "Russian campaign, coalition warfare, exile and return"
+      },
+      "citations_used": []
+    },
+    "schom_life": {
+      "id": "schom_life",
+      "title": "Napoleon Bonaparte: A Life",
+      "author": "Alan Schom",
+      "year": 1997,
+      "pages": 944,
+      "isbn": "978-0060929589",
+      "publisher": "HarperCollins",
+      "focus": "Scholarly biography covering full career from artillery officer to emperor",
+      "reliability": 0.91,
+      "type": "secondary",
+      "usage": [
+        "military_campaigns",
+        "administrative_reforms",
+        "personal_relationships",
+        "financial_management",
+        "egyptian_campaign"
+      ],
+      "key_insights": {
+        "egypt_campaign": "Scientific expedition that enhanced reputation despite military failure",
+        "financial_reforms": "Bank of France, franc stabilization, economic modernization",
+        "family_dynamics": "Complex relationships with siblings and mother",
+        "administrative_talents": "Efficient bureaucracy, prefect system, meritocracy"
+      },
+      "citations_used": []
+    }
+  },
+  "metadata": {
+    "total_sources": 4,
+    "primary_sources": 0,
+    "secondary_sources": 4,
+    "average_reliability": 0.93,
+    "last_updated": "2024-12-19",
+    "version": "1.0"
+  }
+}
